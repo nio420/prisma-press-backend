@@ -22,3 +22,10 @@ A scalable RESTful API built with **Node.js**, **Express.js**, **TypeScript**, a
 - **ORM:** Prisma ORM
 - **Database:** PostgreSQL
 - **Authentication:** JSON Web Tokens (JWT) & bcrypt
+
+
+## Author
+
+**Naimul Islam Omit**, Full Stack Developer
+
+[Portfolio](https://naimulislamomit.com) | [LinkedIn](https://www.linkedin.com/in/md-naimul-islam-omit-b521011a1/) | [Email](mailto:naimulislamomit548@gmail.com)
